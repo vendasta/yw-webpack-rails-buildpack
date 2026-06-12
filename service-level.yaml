@@ -1,0 +1,6 @@
+services:
+  - name: yw-webpack-rails-buildpack
+    owner: honey-badger
+    language: shell
+    nonServiceType: tool
+    description: "Buildpack for webpack-rails"
